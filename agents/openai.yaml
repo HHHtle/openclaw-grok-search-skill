@@ -1,0 +1,3 @@
+interface:
+  display_name: "Grok Search"
+  short_description: "OpenClaw-native Grok web search + fetch"
